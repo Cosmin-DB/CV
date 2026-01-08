@@ -1,0 +1,149 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Awesome CV LaTeX Template for Cover Letter
+%
+% This template has been downloaded from:
+% https://github.com/posquit0/Awesome-CV
+%
+% Authors:
+% Claud D. Park <posquit0.bj@gmail.com>
+% Lars Richter <mail@ayeks.de>
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+% A4 paper size by default, use 'letterpaper' for US letter
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Color for highlights
+% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
+%                 awesome-nephritis, awesome-concrete, awesome-darknight
+\colorlet{awesome}{awesome-red}
+% Uncomment if you would like to specify your own color
+% \definecolor{awesome}{HTML}{CA63A8}
+
+% Colors for text
+% Uncomment if you would like to specify your own color
+% \definecolor{darktext}{HTML}{414141}
+% \definecolor{text}{HTML}{333333}
+% \definecolor{graytext}{HTML}{5D5D5D}
+% \definecolor{lighttext}{HTML}{999999}
+% \definecolor{sectiondivider}{HTML}{5D5D5D}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%	Comment any of the lines below if they are not required
+%-------------------------------------------------------------------------------
+% Available options: circle|rectangle,edge/noedge,left/right
+\photo[circle,noedge,left]{profileCosmin}
+\name{Constantin Cosmin}{Dobrescu}
+\position{Embedded Systems Architect{\enskip\cdotp\enskip}Predoctoral Researcher}
+\address{Ciudad Real, Spain}
+
+\mobile{(+34) 642 841 416}
+\email{cosminef4a@gmail.com}
+\homepage{cosmindb.com}
+\github{Cosmin-DB}
+\linkedin{ccdobrescu}
+
+%\quote{``Think Big, Do the Job \& Enjoy Life''}
+
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION
+%	All of the below lines must be filled out
+%-------------------------------------------------------------------------------
+% The company being applied to
+% Nota: \makelettertitle usa \@recipientname y \@recipientaddress.
+% Si no quieres mostrar destinatario/dirección, puedes omitir \recipient;
+% estos valores por defecto evitan errores de compilación.
+\makeatletter
+\providecommand{\@recipientname}{\mbox{}}
+\providecommand{\@recipientaddress}{\mbox{}}
+\makeatother
+% The date on the letter, default is the date of compilation
+\letterdate{\today}
+% The title of the letter
+\lettertitle{Candidatura --- Arquitecto/a de Software Embebido}
+% How the letter is opened
+\letteropening{Estimado equipo de selección,}
+% How the letter is closed
+\letterclosing{Atentamente,}
+% Any enclosures with the letter
+%\letterenclosure[Adjunto]{Currículum Vitae}
+
+%-------------------------------------------------------------------------------
+% Ajuste de título para evitar hueco cuando no hay destinatario/dirección.
+% (Sobrescribe \makelettertitle solo para este documento.)
+\makeatletter
+\renewcommand*{\makelettertitle}{%
+  \vspace{2mm}
+  {\noindent\hfill\letterdatestyle{\@letterdate}\par}
+  \ifthenelse{\isundefined{\@lettertitle}}
+    {}
+    {\lettertitlestyle{\@lettertitle}\\}
+  \lettertextstyle{\@letteropening}
+}
+\makeatother
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+% Print the header with above personal information
+% Give optional argument to change alignment(C: center, L: left, R: right)
+\makecvheader[R]
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+% Leave any of these blank if they are not needed
+\makecvfooter
+  {\today}
+  {Constantin Cosmin Dobrescu~~~·~~~Cover Letter}
+  {}
+
+% Print the title with above letter information
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+\lettersection{Perfil profesional}
+Mi perfil se ha desarrollado en la intersección entre la ingeniería y la investigación aplicada. He trabajado en entornos de I+D donde el objetivo no es generar conocimiento abstracto, sino transformarlo en sistemas reales, funcionales y evaluables. Mi tesis doctoral se enmarca en un proyecto de prueba de concepto financiado a nivel nacional, orientado al desarrollo de un prototipo y a su validación tecnológica, con una aproximación muy cercana a la realidad industrial.
+
+Este contexto me ha permitido asumir la responsabilidad del desarrollo tecnológico y de decisiones técnicas con impacto directo, trabajando con plazos definidos y entregables exigentes. Estoy acostumbrado a trabajar bajo presión y con deadlines constantes, entendiendo el estrés como la capacidad de priorizar correctamente y llegar siempre a soluciones viables que posteriormente se refinan mediante iteraciones. Mi formación combina ingeniería informática e ingeniería electrónica, lo que me permite abordar los sistemas desde una visión global y adaptarme con rapidez a nuevos contextos técnicos.
+
+\lettersection{Motivación y alineación con ARQUIMEA}
+ARQUIMEA destaca por ser una empresa donde la I+D+i constituye un eje central de su actividad, integrando investigación y desarrollo en sectores de alta exigencia técnica. Este enfoque resulta especialmente atractivo para perfiles híbridos, capaces de moverse entre distintos niveles de abstracción y de aportar valor más allá de un rol estrictamente definido.
+
+La multidisciplinariedad presente en la compañía y la naturaleza de sus proyectos en ámbitos como el aeroespacial, la defensa o la seguridad encajan plenamente con mi trayectoria y forma de trabajar. Asimismo, comparto la responsabilidad asociada a estos sectores, entendiendo el desarrollo de tecnologías de defensa y seguridad, desde una perspectiva profesional y responsable, como un elemento necesario para garantizar la protección, la estabilidad y el progreso de la sociedad.
+
+\lettersection{Encaje y proyección a largo plazo}
+Mi disponibilidad para incorporarme en un plazo aproximado de cuatro meses responde a una cuestión de responsabilidad profesional. Este periodo es necesario para cerrar adecuadamente la etapa final de mi doctorado, finalizar proyectos en curso cuya continuidad depende directamente de mi trabajo y facilitar a la universidad la reorganización de la docencia que actualmente imparto.
+
+Más allá de la incorporación, considero que puedo aportar un valor adicional a medio y largo plazo gracias a mi vinculación con la universidad y los grupos de investigación, facilitando la identificación y captación de talento y reforzando la presencia de la empresa en actividades universitarias en Ciudad Real y Talavera de la Reina. Mi objetivo es desarrollar una carrera profesional a largo plazo en una empresa donde crecer, asumir responsabilidades técnicas y contribuir de forma sostenida a proyectos con sentido y recorrido, incluso si, como ocurre con las buenas decisiones, lo mejor requiere un poco de espera.
+
+\end{cvletter}
+
+
+%-------------------------------------------------------------------------------
+% Print the signature and enclosures with above letter information
+\makeletterclosing
+
+\end{document}
