@@ -1,26 +1,28 @@
 %-------------------------------------------------------------------------------
 %                DICCIONARIO DE ETIQUETAS (VOCABULARY)
 %-------------------------------------------------------------------------------
-% Este archivo centraliza las "Feature Flags" de tu perfil.
-% Úsalas en tus secciones así: \tagged{\TagHw}{ \item {Diseño de PCB...} }
-%-------------------------------------------------------------------------------
 
-% 1. LO COMÚN (La Base)
-% Úsalo para: Datos personales, fechas, empresas y skills transversales (Idiomas, Git, Soft Skills).
-% Se activa: SIEMPRE (en todos los drivers).
-\newcommand{\TagCommon}{common}
+% 1. ELECTRÓNICA (Hardware físico)
+% Puestos: Hardware Engineer, PCB Designer.
+% Contenido: KiCad, Altium, Soldadura, Instrumentación, Diseño de placa.
+\newcommand{\TagElec}{elec}
 
-% 2. PERFIL HARDWARE (Ingeniero Electrónico/Firmware)
-% Úsalo para: PCBs, Altium/KiCad, Soldadura, C/C++, Zephyr, Sensores, LoRaWAN, Instrumentación.
-% Se activa en: cv-embedded.tex
-\newcommand{\TagHw}{hw}
+% 2. FIRMWARE (Código embebido)
+% Puestos: Embedded Software Engineer, Firmware Developer.
+% Contenido: C, C++, Zephyr, RTOS, Micros (ESP32, nRF), Drivers.
+\newcommand{\TagFw}{fw}
 
-% 3. PERFIL DATA & SOFTWARE (Ingeniero de Datos/IA/DevOps)
-% Úsalo para: Python, Pandas, Transformers (IA), Linux Admin, Docker, Cloud, Web.
-% Se activa en: cv-data.tex
+% 3. DATA & SOFTWARE (Mundo lógico)
+% Puestos: Data Scientist, AI Engineer, Backend, DevOps.
+% Contenido: Python, IA, Cloud, Linux, Docker, SQL, Git avanzado.
 \newcommand{\TagData}{data}
 
-% 4. PERFIL ACADÉMICO (Investigador / Uni)
-% Úsalo para: Papers no técnicos (teoría/educación), docencia, burocracia, becas, cursos de investigación.
-% Se activa en: cv-academic.tex (y se mantiene APAGADO para empresas).
-\newcommand{\TagAcademic}{academic}
+% 4. I+D / RESEARCH (Ciencia técnica)
+% Puestos: Depts I+D privados, Centros tecnológicos.
+% Contenido: Papers técnicos (JCR), validación científica, datasets.
+\newcommand{\TagResearch}{research}
+
+% 5. UNIVERSIDAD (Vida académica)
+% Puestos: Profesorado, Postdoc universitario.
+% Contenido: Docencia, gestión de asignaturas, burocracia, sexenios.
+\newcommand{\TagUni}{uni}
