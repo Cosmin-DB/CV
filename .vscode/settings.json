@@ -1,0 +1,63 @@
+{
+  // LaTeX Workshop: configuración local del repo
+  "latex-workshop.latex.clean.subfolder.enabled": true,
+  "latex-workshop.latex.autoBuild.run": "never",
+  "latex-workshop.latex.recipe.default": "lastUsed",
+
+  // Enviar todos los outputs a una carpeta dedicada.
+  // Esto evita que el repo se llene de .aux/.log en la raíz.
+  "latex-workshop.latex.outDir": "out",
+
+  // Limpieza: usar patrones (glob) en vez de delegar en latexmk.
+  // Así el comando "Clean up auxiliary files" borrará TODO lo listado en clean.fileTypes.
+  "latex-workshop.latex.clean.method": "glob",
+
+  // Mantener la limpieza controlada por LaTeX Workshop.
+  // (Puedes dispararla desde Command Palette: "LaTeX Workshop: Clean up auxiliary files")
+  "latex-workshop.latex.clean.fileTypes": [
+    "*.aux",
+    "*.bbl",
+    "*.bcf",
+    "*.blg",
+    "*.fdb_latexmk",
+    "*.fls",
+    "*.idx",
+    "*.ilg",
+    "*.ind",
+    "*.lof",
+    "*.log",
+    "*.lot",
+    "*.nav",
+    "*.out",
+    "*.run.xml",
+    "*.snm",
+    "*.synctex.gz",
+    "*.toc",
+    "*.vrb",
+    "*.xdv"
+  ],
+
+  // Herramientas/recetas: solo XeLaTeX via latexmk
+  "latex-workshop.latex.tools": [
+    {
+      "name": "xelatexmk",
+      "command": "latexmk",
+      "args": [
+        "-shell-escape",
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-xelatex",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "xelatexmk",
+      "tools": ["xelatexmk"]
+    }
+  ]
+}
