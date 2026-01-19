@@ -1,0 +1,19 @@
+% !TEX TS-program = xelatex
+\documentclass[11pt, a4paper]{awesome-cv}
+
+% 1. Configuración básica de directorios
+\fontdir[fonts/] 
+\colorlet{awesome}{awesome-red} 
+
+% 2. Cargar tus etiquetas
+\usepackage{tagging}
+\input{config/vocabulary.tex}
+
+% 3. ACTIVAR PERFIL 
+\usetag{\TagCommon}
+\usetag{\TagHw}
+
+% 4. Cargar el cuerpo
+\begin{document}
+\input{cv-body.tex}
+\end{document}

@@ -1,0 +1,26 @@
+%-------------------------------------------------------------------------------
+%                DICCIONARIO DE ETIQUETAS (VOCABULARY)
+%-------------------------------------------------------------------------------
+% Este archivo centraliza las "Feature Flags" de tu perfil.
+% Úsalas en tus secciones así: \tagged{\TagHw}{ \item {Diseño de PCB...} }
+%-------------------------------------------------------------------------------
+
+% 1. LO COMÚN (La Base)
+% Úsalo para: Datos personales, fechas, empresas y skills transversales (Idiomas, Git, Soft Skills).
+% Se activa: SIEMPRE (en todos los drivers).
+\newcommand{\TagCommon}{common}
+
+% 2. PERFIL HARDWARE (Ingeniero Electrónico/Firmware)
+% Úsalo para: PCBs, Altium/KiCad, Soldadura, C/C++, Zephyr, Sensores, LoRaWAN, Instrumentación.
+% Se activa en: cv-embedded.tex
+\newcommand{\TagHw}{hw}
+
+% 3. PERFIL DATA & SOFTWARE (Ingeniero de Datos/IA/DevOps)
+% Úsalo para: Python, Pandas, Transformers (IA), Linux Admin, Docker, Cloud, Web.
+% Se activa en: cv-data.tex
+\newcommand{\TagData}{data}
+
+% 4. PERFIL ACADÉMICO (Investigador / Uni)
+% Úsalo para: Papers no técnicos (teoría/educación), docencia, burocracia, becas, cursos de investigación.
+% Se activa en: cv-academic.tex (y se mantiene APAGADO para empresas).
+\newcommand{\TagAcademic}{academic}

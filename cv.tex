@@ -68,6 +68,9 @@
 
 % \quote{``Be the change that you want to see in the world."}
 
+\usepackage{tagging}
+
+\input{config/vocabulary.tex}
 
 %-------------------------------------------------------------------------------
 \begin{document}
@@ -88,15 +91,15 @@
 %	CV/RESUME CONTENT
 %	Each section is imported separately, open each file in turn to modify content
 %-------------------------------------------------------------------------------
-\input{cv/education.tex}
-\input{cv/skills.tex}
-\input{cv/experience.tex}
+\input{sections/education.tex}
+\input{sections/skills.tex}
+\input{sections/experience.tex}
 \newpage
-\input{cv/service.tex}
-\input{cv/publications.tex}
+\input{sections/service.tex}
+\input{sections/publications.tex}
 \newpage
-\input{cv/courses_certificates.tex}
-\input{cv/honors.tex}
+\input{sections/courses_certificates.tex}
+\input{sections/honors.tex}
 %-------------------------------------------------------------------------------
 
 \end{document}

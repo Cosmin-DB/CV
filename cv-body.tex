@@ -1,0 +1,36 @@
+%-------------------------------------------------------------------------------
+%                DATOS PERSONALES (Común a todos los CVs)
+%-------------------------------------------------------------------------------
+% \photo{./img/profileCosmin.jpg} % Descomenta si usas foto
+\name{Constantin Cosmin}{Dobrescu}
+\position{PhD Candidate}
+\address{Ciudad Real, Spain}
+
+\mobile{(+34) 642 841 416}
+\email{cosminef4a@gmail.com}
+\homepage{cosmindb.com}
+\github{Cosmin-DB}
+\linkedin{ccdobrescu}
+\googlescholar{E_5-K1oAAAAJ}{Cosmin C. Dobrescu} 
+
+%-------------------------------------------------------------------------------
+%                ESTRUCTURA DEL DOCUMENTO
+%-------------------------------------------------------------------------------
+\makecvheader
+
+\makecvfooter
+  {\today}
+  {Constantin Cosmin Dobrescu~~~·~~~Curriculum Vitae}
+  {\thepage}
+
+% Importamos las secciones. 
+% Como usamos TAGS dentro de ellas, se filtrarán solas.
+\input{sections/education.tex}
+\input{sections/skills.tex}
+\input{sections/experience.tex}
+
+% Nota: Quitamos los \newpage forzados, deja que LaTeX fluya
+\input{sections/service.tex} 
+\input{sections/publications.tex}
+\input{sections/courses_certificates.tex}
+\input{sections/honors.tex}
